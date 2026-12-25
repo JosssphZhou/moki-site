@@ -18,7 +18,7 @@ const el=id=>document.getElementById(id);
 let en=!navigator.language.startsWith('zh'),i=2;
 function show(step=0){
 i=(i+step+8)%8;
-el('friend').style.backgroundPosition=(i%4*100/3)+'% '+(i<4?14:84)+'%';
+el('friend').style.backgroundPosition=([0,33.33,66.67,100,0,33,64.6,98][i])+'% '+(i<4?14:84)+'%';
 const words=en?['Searching','Working','Arranging','Connecting','Waiting','Reading','Untangling','Celebrating']:['查找线索','专注工作','整理画布','手机协作','等候回应','阅读资料','排查连接','庆祝完成'];
 el('label').textContent=words[i]+' · '+(i+1)+'/8';
 }
