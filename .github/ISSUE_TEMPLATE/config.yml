@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Mac beta / 申请 Mac 版内测
+    url: https://moki.team/#apply
+    about: Request access on the Moki website. 请在官网申请，无需公开邮箱。
+  - name: Privacy / 使用数据与隐私
+    url: https://github.com/JosssphZhou/moki-site/blob/main/PRIVACY.md
+    about: See what Moki reports and how to opt out. 查看使用数据和关闭方式。

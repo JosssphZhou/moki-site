@@ -1,0 +1,19 @@
+name: Ask a question / 使用咨询
+description: Get help with Moki in English or Chinese. 可以直接用中文提问。
+labels: [question]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This question is public. Do not include contact details, API keys, or private conversations.
+        提问会公开显示。请勿留下联系方式、密钥或私人对话。
+  - type: textarea
+    id: question
+    attributes:
+      label: What do you need help with? / 你遇到了什么困难？
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: What have you tried? / 你试过哪些方法？

@@ -1,0 +1,31 @@
+name: Report a bug / 报告问题
+description: Tell us how to reproduce a problem in Moki or on the website. 反馈应用或官网故障。
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This report is public. Remove secrets and personal data. Do not disclose security vulnerabilities here.
+        反馈会公开显示。请移除密钥和个人信息，勿在此披露安全漏洞。
+  - type: input
+    id: environment
+    attributes:
+      label: App or browser version and OS / 应用或浏览器版本及操作系统
+      placeholder: Moki or browser version, macOS version
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / 复现步骤
+      description: Where did you start and what did you do? 请按顺序描述操作。
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened? / 实际结果
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect? / 预期结果

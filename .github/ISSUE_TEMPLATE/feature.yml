@@ -1,0 +1,20 @@
+name: Request a feature / 功能建议
+description: Describe a task you want to do in Moki. 说说你想用 Moki 完成什么任务。
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This request is public. Use examples without private data.
+        建议会公开显示。请用不含私人信息的示例。
+  - type: textarea
+    id: goal
+    attributes:
+      label: What are you trying to do? / 你想完成什么任务？
+      description: Where does your current workflow fall short? 现在的做法哪里不方便？
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: How should Moki help? / 希望 Moki 如何改进？
